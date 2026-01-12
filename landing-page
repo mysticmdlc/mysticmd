@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mobile Auto Detailing</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional mobile auto detailing focused on preservation, protection, and long-term results.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Auto Detailing for Owners Who Care About Their Vehicles</h1>
+    <p>Mobile detailing that protects paint, preserves interiors, and avoids shortcuts.</p>
+    <a href="/contact">Book Your Detail</a>
+  </header>
+
+  <section>
+    <h2>Services</h2>
+    <ul>
+      <li>Exterior Detailing</li>
+      <li>Interior Detailing</li>
+      <li>Maintenance Plans</li>
+    </ul>
+    <p>Ceramic coatings available by request.</p>
+  </section>
+
+  <section>
+    <h2>Why This Exists</h2>
+    <p>This service is built for owners who want their vehicles treated properly, not rushed.</p>
+  </section>
+
+  <footer>
+    <p>Locally owned. Personally serviced.</p>
+  </footer>
+
+</body>
+</html>
